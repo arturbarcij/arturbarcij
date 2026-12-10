@@ -32,6 +32,8 @@ Co-founder and CEO of [Neuromorph Labs](https://neuromorph-labs.com), building h
 **Tools**<br>
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
 
+**Maths & CS:** linear algebra, probability and statistics, optimisation, stochastic calculus, algorithms and data structures, compilers
+
 **Currently learning:** CUDA, Triton and multi-GPU training
 
 [LinkedIn](https://www.linkedin.com/in/artur-barcij/) | [neuromorph-labs.com](https://neuromorph-labs.com) | [havenspor.com](https://havenspor.com)
