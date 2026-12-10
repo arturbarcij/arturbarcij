@@ -1,6 +1,6 @@
 ### Hi, I'm Artur
 
-Co-founder and CEO of [Neuromorph Labs](https://neuromorph-labs.com), building heterogeneous compute for edge AI. Starting an MSc in Human-Centered AI at DTU in 2027.
+Co-founder of [Neuromorph Labs](https://neuromorph-labs.com), building heterogeneous compute for edge AI. Starting an MSc in Human-Centered AI at DTU in 2027.
 
 **What I build**
 
